@@ -1,0 +1,51 @@
+publiccodeYmlVersion: "0.8"
+name: Documentation Linter GitHub Workflow
+url: https://github.com/minvws/workflow-documentation-linter
+softwareType: configurationFiles
+developmentStatus: stable
+
+platforms:
+  - linux
+
+categories:
+  - it-development
+
+organisation:
+  uri: https://github.com/minvws
+  name: Ministerie van Volksgezondheid, Welzijn en Sport
+
+description:
+  en:
+    localisedName: Documentation Linter GitHub Workflow
+    shortDescription: >-
+      GitHub workflow that lints Markdown documentation with markdownlint on
+      pull requests.
+    longDescription: |
+      This GitHub Actions workflow runs the markdownlint-cli2 Markdown linter by
+      David Anson on all Markdown files in a repository when a pull request
+      changes Markdown files. It uses the .markdownlint.json configuration file
+      of the repository. The workflow is designed to be as generic as possible,
+      so it can be reused in any project, and is part of a collection of generic
+      GitHub Actions pipelines.
+    features:
+      - Lints all Markdown files with markdownlint-cli2
+      - Runs on pull requests that change Markdown files
+      - Uses the repository .markdownlint.json configuration
+
+legal:
+  license: EUPL-1.2
+  mainCopyrightOwner: Ministerie van Volksgezondheid, Welzijn en Sport
+
+maintenance:
+  type: internal
+  contacts:
+    - name: Ministerie van Volksgezondheid, Welzijn en Sport
+
+localisation:
+  localisationReady: false
+  availableLanguages:
+    - en
+
+dependsOn:
+  proprietary:
+    - name: GitHub Actions
